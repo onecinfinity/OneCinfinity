@@ -1,5 +1,4 @@
-Options -Indexes +Includes
-AddOutputFilter INCLUDES .html
+Options -Indexes
 
 # Browser caching
 <IfModule mod_expires.c>
