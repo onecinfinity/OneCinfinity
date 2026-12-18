@@ -59,6 +59,8 @@
         </div>
     </div>
     -->
+    <link rel="stylesheet" href="css/leadership.css">
+    <script defer src="js/leadership.js"></script>
     </head>
     <body>
 
@@ -213,7 +215,7 @@
                     preload="none"
                     aria-hidden="true"
                     poster="image/hero-poster.webp">
-                    <source src="video/13610522_4096_2160_24fps.mp4" type="video/mp4">
+                    <source src="video/13610522-4096-2160-24fps.mp4" type="video/mp4">
                 </video>
                 <div class="hero-container position-relative">
                     <div class="d-flex flex-column gspace-2">
@@ -477,9 +479,9 @@
         <!-- Section Why Choose Us -->
         <div class="section">
             <div class="hero-container">
-                <div class="d-flex flex-column flex-xl-row gspace-5">
+                <div class="home-values">
                     <div class="chooseus-card-container">
-                        <div class="d-flex flex-column gspace-2">
+                        <div class="home-values-cards">
                             <div class="card card-chooseus  animate-box animated fast animate__animated" data-animate="animate__fadeInLeft">
                                 <div class="chooseus-icon-wrapper">
                                     <div class="chooseus-spacer above"></div>
@@ -540,7 +542,7 @@
                         </div>
                     </div>
                     <div class="chooseus-content-container">
-                        <div class="d-flex flex-column gspace-5">
+                        <div class="home-values-intro">
                             <div class="d-flex flex-column gspace-2">
                                 <div class="sub-heading  animate-box animated animate__animated" data-animate="animate__fadeInDown">
                                     <i class="fa-regular fa-circle-dot"></i>
@@ -572,6 +574,28 @@
                 </div>
             </div>
         </div>
+
+        <section id="leadership" class="leadership" aria-labelledby="director-name">
+            <div class="director-layout hero-container">
+                <div class="director-image animate__animated" data-animate="animate__fadeInUp">
+                    <img src="image/rabiya-fatima.webp" alt="Rabiya Fatima" width="1122" height="1402"
+                        loading="lazy" decoding="async">
+                </div>
+                <div class="director-copy animate__animated" data-animate="animate__fadeInRight" data-delay="120">
+                    <div class="sub-heading">
+                        <i class="fa-regular fa-circle-dot" aria-hidden="true"></i>
+                        <span>Meet Our Managing Director</span>
+                    </div>
+                    <h2 id="director-name">Rabiya Fatima</h2>
+                    <p class="director-role">Managing Director, OneCinfinity</p>
+                    <p>Rabiya leads OneCinfinity with a focus on lasting client relationships, new ideas, and sustainable growth.</p>
+                    <a class="btn btn-accent" href="about/#leadership">
+                        <span class="btn-title"><span>Discover Her Vision</span></span>
+                        <span class="icon-circle" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
 
         <!-- Section Guide -->
         <div class="section-guide">
@@ -800,7 +824,7 @@
         </div>
 
         <!-- Section Digital Process -->
-        <div class="section-wrapper-digital-process">
+        <div class="section-wrapper-digital-process home-process">
             <div class="section digital-process-banner">
                 <div class="hero-container">
                     <div class="digital-process-content">
