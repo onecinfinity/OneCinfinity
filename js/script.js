@@ -211,11 +211,7 @@ Promise.all([
     })
     .catch(error => {
         console.error('Error initializing the shared page shell:', error);
-    })
-    .finally(() => {
-        globalLoaderState.shellReady = true;
-        maybeHideGlobalLoader();
-  });
+    });
       
 function initBannerVideo() {
     var $video = $('#banner-video-background');
