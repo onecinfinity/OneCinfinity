@@ -61,7 +61,8 @@
     -->
     <link rel="stylesheet" href="css/leadership.css">
     <script defer src="js/leadership.js"></script>
-    </head>
+    <link rel="stylesheet" href="css/people.css">
+</head>
     <body>
 
     <!-- Section Header -->
@@ -597,6 +598,59 @@
             </div>
         </section>
 
+        <section id="team" class="people-section" aria-labelledby="team-title">
+            <div class="people-container">
+                <h2 id="team-title" class="people-heading">Meet Our Team</h2>
+                <ul class="people-grid" role="list">
+                    <li class="people-card">
+                        <div class="people-portrait">
+                            <img src="image/team/fatima-khan.webp" alt=""
+                                width="640" height="800" loading="lazy" decoding="async">
+                        </div>
+                        <div class="people-card-copy">
+                            <h3>
+                                <a class="people-name" href="graphic-designing-services/#specialist">
+                                    Fatima Khan <span aria-hidden="true">&nearr;</span>
+                                </a>
+                            </h3>
+                            <p class="people-role">Graphic Designer</p>
+                        </div>
+                    </li>
+                    <li class="people-card">
+                        <div class="people-portrait">
+                            <img src="image/team/abdul-rehman.webp" alt="Abdul Rehman, Senior Web Developer at OneCinfinity"
+                                width="640" height="800" loading="lazy" decoding="async">
+                        </div>
+                        <div class="people-card-copy">
+                            <h3>
+                                <a class="people-name" href="web-development-company/#specialist">
+                                    Abdul Rehman <span aria-hidden="true">&nearr;</span>
+                                </a>
+                            </h3>
+                            <p class="people-role">Senior Web Developer</p>
+                        </div>
+                    </li>
+                    <li class="people-card">
+                        <div class="people-portrait">
+                            <img src="image/team/sheikh-muhammad-abdullah.webp" alt=""
+                                width="640" height="800" loading="lazy" decoding="async">
+                        </div>
+                        <div class="people-card-copy">
+                            <h3>
+                                <a class="people-name" href="seo-services/#specialist">
+                                    Sheikh Muhammad Abdullah <span aria-hidden="true">&nearr;</span>
+                                </a>
+                            </h3>
+                            <p class="people-role">Senior SEO &amp; Meta Ads Specialist</p>
+                        </div>
+                    </li>
+                </ul>
+                <a class="people-link people-team-link" href="about/#team">
+                    More about the team <span aria-hidden="true">→</span>
+                </a>
+            </div>
+        </section>
+
         <!-- Section Guide -->
         <div class="section-guide">
             <div class="guide-banner">
@@ -1017,7 +1071,20 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "One Cinfinity",
+  "@id": "https://www.onecinfinity.com/#organization",
+  "name": "OneCinfinity",
+  "employee": {
+    "@type": "Person",
+    "@id": "https://www.onecinfinity.com/about/#abdul-rehman",
+    "name": "Abdul Rehman",
+    "jobTitle": "Senior Web Developer",
+    "url": "https://arehman.me/",
+    "image": "https://www.onecinfinity.com/image/team/abdul-rehman.webp",
+    "sameAs": [
+      "https://github.com/abdulrehman688",
+      "https://www.linkedin.com/in/abdulrehman-web-developer/"
+    ]
+  },
   "url": "https://www.onecinfinity.com/",
   "logo": "https://www.onecinfinity.com/image/OneCinfinity%20logo%20dark.png",
   "contactPoint": {

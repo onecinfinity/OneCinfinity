@@ -83,7 +83,20 @@ setTimeout(loadGTM,3500);
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "One Cinfinity",
+  "@id": "https://www.onecinfinity.com/#organization",
+  "name": "OneCinfinity",
+  "employee": {
+    "@type": "Person",
+    "@id": "https://www.onecinfinity.com/about/#abdul-rehman",
+    "name": "Abdul Rehman",
+    "jobTitle": "Senior Web Developer",
+    "url": "https://arehman.me/",
+    "image": "https://www.onecinfinity.com/image/team/abdul-rehman.webp",
+    "sameAs": [
+      "https://github.com/abdulrehman688",
+      "https://www.linkedin.com/in/abdulrehman-web-developer/"
+    ]
+  },
   "url": "https://www.onecinfinity.com/",
   "logo": "https://www.onecinfinity.com/image/OneCinfinity%20logo%20dark.png",
   "contactPoint": {
@@ -130,6 +143,7 @@ setTimeout(loadGTM,3500);
 </script>
     <link rel="stylesheet" href="css/leadership.css">
     <script defer src="js/leadership.js"></script>
+    <link rel="stylesheet" href="css/people.css">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -368,6 +382,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <p>She focuses on building meaningful professional relationships, encouraging excellence across the team, and helping OneCinfinity grow sustainably.</p>
                     <p class="director-statement">At OneCinfinity, leadership means turning vision into action and opportunities into lasting achievements.</p>
                 </div>
+            </div>
+        </section>
+
+        <section id="team" class="people-section" aria-labelledby="team-title">
+            <div class="people-container">
+                <h2 id="team-title" class="people-heading">Meet the Team</h2>
+                <ul class="people-grid" role="list">
+                    <li class="people-card">
+                        <div class="people-portrait">
+                            <img src="image/team/fatima-khan.webp" alt=""
+                                width="640" height="800" loading="lazy" decoding="async">
+                        </div>
+                        <div class="people-card-copy">
+                            <h3>Fatima Khan</h3>
+                            <p class="people-role">Graphic Designer</p>
+                            <p class="people-bio">Fatima creates brand identities and graphics for digital campaigns.</p>
+                            <a class="people-link" href="graphic-designing-services/#specialist">
+                                Graphic design services <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="people-card">
+                        <div class="people-portrait">
+                            <img src="image/team/abdul-rehman.webp" alt="Abdul Rehman, Senior Web Developer at OneCinfinity"
+                                width="640" height="800" loading="lazy" decoding="async">
+                        </div>
+                        <div class="people-card-copy">
+                            <h3 id="abdul-rehman">Abdul Rehman</h3>
+                            <p class="people-role">Senior Web Developer</p>
+                            <p class="people-bio">Abdul builds responsive websites with a focus on speed and usability.</p>
+                            <a class="people-link" href="web-development-company/#specialist">
+                                Web development services <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="people-card">
+                        <div class="people-portrait">
+                            <img src="image/team/sheikh-muhammad-abdullah.webp" alt=""
+                                width="640" height="800" loading="lazy" decoding="async">
+                        </div>
+                        <div class="people-card-copy">
+                            <h3>Sheikh Muhammad Abdullah</h3>
+                            <p class="people-role">Senior SEO &amp; Meta Ads Specialist</p>
+                            <p class="people-bio">Abdullah helps clients improve search visibility and reach audiences through paid campaigns.</p>
+                            <a class="people-link" href="seo-services/#specialist">
+                                SEO services <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </li>
+                </ul>
             </div>
         </section>
 
